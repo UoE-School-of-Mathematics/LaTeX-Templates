@@ -220,26 +220,29 @@
 
 \renewenvironment{abstract}{
     % Abstracts don't need a chapter number...
-    \chapter*{\abstractname}
-}{
     % ...but do need adding to the contents page.
+    \clearpage
+    \phantomsection
     \addcontentsline{toc}{chapter}{\abstractname}
+    \chapter*{\abstractname}
 }
 
 
 \newenvironment{laysummary}{
     % A lay summary is required for PhD theses and is not included in the page count. We treat it in a similar way to the abstract here.
-    \chapter*{Lay Summary}
-}{
+    \clearpage
+    \phantomsection
     \addcontentsline{toc}{chapter}{Lay Summary}
+    \chapter*{Lay Summary}
 }
 
 
 \newenvironment{acknowledgements}{
     % Acknowledgements environment similar to abtract and lay summary.
-    \chapter*{Acknowledgements}
-}{
+    \clearpage
+    \phantomsection
     \addcontentsline{toc}{chapter}{Acknowledgements}
+    \chapter*{Acknowledgements}
 }
 
 
